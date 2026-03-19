@@ -1,0 +1,18 @@
+# Videos
+*.mp4
+*.mov
+*.avi
+
+# Large dataset files
+Airport_Drone_Dataset/images/
+Airport_Drone_Dataset/labels/
+
+# Generated outputs
+tracking_output/
+runs/
+data_test_tmp.yaml
+
+# Python
+__pycache__/
+*.pyc
+.DS_Store
